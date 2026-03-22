@@ -1,2 +1,66 @@
-# RelokingMIDI
-Text to midi - generate any midi you want with prompts with a powerful built in AI!
+# 🎹 Reloking MIDI v2.8 (AI Co-Producer)
+
+**Reloking MIDI** — это интеллектуальный VST3 инструмент (Generator) для FL Studio и других DAW. Он превращает ваши текстовые описания в готовые MIDI-паттерны, используя мощь современных языковых моделей. В отличие от обычных генераторов, Reloking обладает **памятью сессии**, что делает его вашим полноценным AI-соавтором.
+
+---
+
+## 🚀 Быстрый старт / Download
+
+Вы можете скачать готовую сборку (бинарные файлы) по ссылке ниже:
+
+👉 [**📥 Скачать Reloking MIDI (Google Drive)**](https://drive.google.com/drive/folders/1jpCB8Jzss7qlPfI2TozxvAIpWD5yKLK4?usp=sharing)
+
+---
+
+## ✨ Основные возможности (v2.8)
+
+* **🧠 Музыкальная память:** Плагин запоминает контекст текущей сессии. Вы можете сгенерировать мелодию, а затем попросить: *"Сделай под неё 808-й бас"*, и ИИ учтет тональность и ритм предыдущих генераций.
+* **🚀 Поддержка топовых моделей:** * **GLM-5-Turbo** (оптимизирована для музыки, высокая скорость, поддержка контекста).
+    * **Gemini 3.1 Flash** (лучшая логика и глубокое понимание структуры трека).
+* **🔗 Прямой Drag-and-Drop:** Просто перетащите сгенерированный паттерн из окна плагина на любой инструмент в Channel Rack или Piano Roll.
+* **🛠 Режим Инструмента (Synth):** Плагин официально определяется как **Generator**, что решает проблемы с MIDI-маршрутизацией и позволяет использовать его напрямую в Channel Rack.
+* **💬 Система чата:** В реальном времени отслеживайте историю ваших запросов и ответов ИИ прямо в интерфейсе плагина.
+
+---
+
+## 🛠 Установка (Windows)
+
+1.  **Скачайте файл** `RelokingMIDI.vst3` по ссылке выше.
+2.  **Скопируйте его** в системную папку плагинов:
+    `C:\Program Files\Common Files\VST3`
+3.  **В FL Studio:**
+    * Откройте **Plugin Manager**.
+    * Нажмите **Find installed plugins**.
+    * **ВАЖНО:** Убедитесь, что включена опция **Verify plugins**, чтобы FL Studio распознала плагин как **Synth** (Instrument).
+4.  Добавьте плагин через кнопку **(+)** в Channel Rack.
+
+---
+
+## 💡 Примеры промптов
+
+* *«Aggressive dark techno kick pattern, 135 bpm, 4 bars.»*
+* *«Emotional lo-fi piano chords in C# Minor, jazz voicing.»*
+* *«(Контекстный запрос): Now create a bassline that follows these chords, keeping the same vibe.»*
+
+---
+
+## ⚙️ Техническая информация
+
+* **Framework:** JUCE (C++)
+* **API:** Google Gemini & Zhipu AI (GLM)
+* **Format:** VST3 (64-bit)
+* **Requirements:** Активное интернет-соединение для связи с серверами ИИ.
+
+---
+
+## 📝 Roadmap
+
+- [x] Интеграция GLM-5-Turbo и системы чатов.
+- [x] Перевод плагина в категорию Instruments.
+- [x] Автоматическое сохранение истории в проект (.flp).
+- [ ] Кнопки быстрой транспозиции октав в UI.
+- [ ] Поддержка локальных моделей (Ollama/LM Studio).
+
+---
+
+**Developed with ❤️ by Mazur Kirill (Reloking)**
